@@ -1,5 +1,7 @@
 # Briefly AI
 
+**Live demo:** https://briefly-ai-tmbo.onrender.com
+
 **Understand more. Remember better.**
 
 Briefly AI is an AI-powered learning and summarization platform that transforms articles, YouTube videos, uploaded videos, and documents into structured, easy-to-understand content.
